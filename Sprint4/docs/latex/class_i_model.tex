@@ -1,0 +1,159 @@
+\doxysection{IModel Class Reference}
+\hypertarget{class_i_model}{}\label{class_i_model}\index{IModel@{IModel}}
+
+
+Interface for \doxylink{class_model}{Model} classes.  
+
+
+
+
+{\ttfamily \#include $<$IModel.\+h$>$}
+
+
+
+Inheritance diagram for IModel\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=163pt]{class_i_model__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for IModel\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=163pt]{class_i_model__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+virtual \mbox{\hyperlink{class_i_model_aa2186cfae3cae48a544121fed2658ff5}{\texorpdfstring{$\sim$}{\string~}\+IModel}} ()
+\begin{DoxyCompactList}\small\item\em Virtual destructor. \end{DoxyCompactList}\item 
+virtual void \mbox{\hyperlink{class_i_model_ae3e4b17cdf888d49af7624b3bb68bfea}{add}} (\mbox{\hyperlink{class_i_system}{ISystem}} \texorpdfstring{$\ast$}{*}s)=0
+\begin{DoxyCompactList}\small\item\em Pure virtual method to add a \doxylink{class_system}{System} to the model. \end{DoxyCompactList}\item 
+virtual void \mbox{\hyperlink{class_i_model_af719ab8b177ef974818492221648010f}{add}} (\mbox{\hyperlink{class_i_flow}{IFlow}} \texorpdfstring{$\ast$}{*}f)=0
+\begin{DoxyCompactList}\small\item\em Pure virtual method to add a \doxylink{class_flow}{Flow} to the model. \end{DoxyCompactList}\item 
+virtual void \mbox{\hyperlink{class_i_model_adcd130c69b5bece100edcafb41c9f49b}{run\+Simulation}} ()=0
+\begin{DoxyCompactList}\small\item\em Pure virtual method to run the simulation (default logic). \end{DoxyCompactList}\item 
+virtual void \mbox{\hyperlink{class_i_model_af7bc3c76ebd9d5fd892bdadb1d121cdc}{run\+Simulation}} (int start\+Time, int end\+Time)=0
+\begin{DoxyCompactList}\small\item\em Pure virtual method to run the simulation within a specific interval. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Interface for \doxylink{class_model}{Model} classes. 
+
+Defines the contract for a simulation model, including methods for adding components (systems and flows) and running the simulation. 
+
+\label{doc-constructors}
+\Hypertarget{class_i_model_doc-constructors}
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{class_i_model_aa2186cfae3cae48a544121fed2658ff5}\index{IModel@{IModel}!````~IModel@{\texorpdfstring{$\sim$}{\string~}IModel}}
+\index{````~IModel@{\texorpdfstring{$\sim$}{\string~}IModel}!IModel@{IModel}}
+\doxysubsubsection{\texorpdfstring{\texorpdfstring{$\sim$}{\string~}IModel()}{\string~IModel()}}
+{\footnotesize\ttfamily \label{class_i_model_aa2186cfae3cae48a544121fed2658ff5} 
+virtual IModel\+::\texorpdfstring{$\sim$}{\string~}\+IModel (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [virtual]}}
+
+
+
+Virtual destructor. 
+
+
+
+\label{doc-func-members}
+\Hypertarget{class_i_model_doc-func-members}
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_i_model_af719ab8b177ef974818492221648010f}\index{IModel@{IModel}!add@{add}}
+\index{add@{add}!IModel@{IModel}}
+\doxysubsubsection{\texorpdfstring{add()}{add()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily \label{class_i_model_af719ab8b177ef974818492221648010f} 
+virtual void IModel\+::add (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{class_i_flow}{IFlow}} \texorpdfstring{$\ast$}{*}}]{f}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+Pure virtual method to add a \doxylink{class_flow}{Flow} to the model. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em f} & Pointer to the flow. \\
+\hline
+\end{DoxyParams}
+
+
+Implemented in \mbox{\hyperlink{class_model_a9eb02f8f21bbd765aaee331b347984cc}{Model}}.
+
+\Hypertarget{class_i_model_ae3e4b17cdf888d49af7624b3bb68bfea}\index{IModel@{IModel}!add@{add}}
+\index{add@{add}!IModel@{IModel}}
+\doxysubsubsection{\texorpdfstring{add()}{add()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily \label{class_i_model_ae3e4b17cdf888d49af7624b3bb68bfea} 
+virtual void IModel\+::add (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{class_i_system}{ISystem}} \texorpdfstring{$\ast$}{*}}]{s}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+Pure virtual method to add a \doxylink{class_system}{System} to the model. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em s} & Pointer to the system. \\
+\hline
+\end{DoxyParams}
+
+
+Implemented in \mbox{\hyperlink{class_model_a6dce2394e95fc5209e35b8a42bad099e}{Model}}.
+
+Here is the caller graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{class_i_model_ae3e4b17cdf888d49af7624b3bb68bfea_icgraph}
+\end{center}
+\end{figure}
+\Hypertarget{class_i_model_adcd130c69b5bece100edcafb41c9f49b}\index{IModel@{IModel}!runSimulation@{runSimulation}}
+\index{runSimulation@{runSimulation}!IModel@{IModel}}
+\doxysubsubsection{\texorpdfstring{runSimulation()}{runSimulation()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily \label{class_i_model_adcd130c69b5bece100edcafb41c9f49b} 
+virtual void IModel\+::run\+Simulation (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+Pure virtual method to run the simulation (default logic). 
+
+
+
+Implemented in \mbox{\hyperlink{class_model_a380396b521b2f20964bde3431ec4e9c6}{Model}}.
+
+Here is the caller graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{class_i_model_adcd130c69b5bece100edcafb41c9f49b_icgraph}
+\end{center}
+\end{figure}
+\Hypertarget{class_i_model_af7bc3c76ebd9d5fd892bdadb1d121cdc}\index{IModel@{IModel}!runSimulation@{runSimulation}}
+\index{runSimulation@{runSimulation}!IModel@{IModel}}
+\doxysubsubsection{\texorpdfstring{runSimulation()}{runSimulation()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily \label{class_i_model_af7bc3c76ebd9d5fd892bdadb1d121cdc} 
+virtual void IModel\+::run\+Simulation (\begin{DoxyParamCaption}\item[{int}]{start\+Time}{, }\item[{int}]{end\+Time}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+Pure virtual method to run the simulation within a specific interval. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em start\+Time} & Start time of the simulation. \\
+\hline
+{\em end\+Time} & End time of the simulation. \\
+\hline
+\end{DoxyParams}
+
+
+Implemented in \mbox{\hyperlink{class_model_aa2f8c3e3be00885e88510e67e5085525}{Model}}.
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+My\+Vensim/src/lib/interface/\mbox{\hyperlink{_i_model_8h}{IModel.\+h}}\end{DoxyCompactItemize}

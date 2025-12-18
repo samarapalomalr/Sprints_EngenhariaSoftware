@@ -1,0 +1,5 @@
+<map id="ISystem" name="ISystem">
+<area shape="rect" id="Node000001" title="Interface for System classes." alt="" coords="5,5,94,117"/>
+<area shape="rect" id="Node000002" href="$class_system.html" title="Class representing a System (stock) in the simulation." alt="" coords="6,165,93,363"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="50,130,52,166,47,165,49,135"/>
+</map>

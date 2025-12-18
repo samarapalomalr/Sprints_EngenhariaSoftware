@@ -1,0 +1,9 @@
+<map id="System::setValue" name="System::setValue">
+<area shape="rect" id="Node000001" title="Sets a new value for the system." alt="" coords="560,13,695,38"/>
+<area shape="rect" id="Node000002" href="$classunit__System.html#a87340756c64075eb2006233567b0aa40" title="Unit test for the setValue method. Verifies if the system correctly updates its stored value." alt="" coords="320,5,512,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="547,28,512,28,512,23,547,23"/>
+<area shape="rect" id="Node000003" href="$classunit__System.html#a521c0a0a4b3dca5cf11a4335d763dbb4" title="Global execution of all System unit tests." alt="" coords="108,5,272,45"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="306,28,272,28,272,23,306,23"/>
+<area shape="rect" id="Node000004" href="$test_2unit_2main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title=" " alt="" coords="5,13,60,38"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="94,28,60,28,60,23,94,23"/>
+</map>

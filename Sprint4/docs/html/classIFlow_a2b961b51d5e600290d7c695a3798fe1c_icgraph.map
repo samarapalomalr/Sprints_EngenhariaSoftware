@@ -1,0 +1,5 @@
+<map id="IFlow::getOrigin" name="IFlow::getOrigin">
+<area shape="rect" id="Node000001" title="Pure virtual method to get the source system." alt="" coords="215,5,339,31"/>
+<area shape="rect" id="Node000002" href="$classModel.html#aa2f8c3e3be00885e88510e67e5085525" title="Runs the simulation within a defined time interval." alt="" coords="5,5,167,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="201,21,167,21,167,15,201,15"/>
+</map>

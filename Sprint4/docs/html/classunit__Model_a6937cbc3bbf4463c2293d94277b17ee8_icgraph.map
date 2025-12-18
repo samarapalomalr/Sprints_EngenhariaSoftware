@@ -1,0 +1,7 @@
+<map id="unit_Model::unit_Model_add" name="unit_Model::unit_Model_add">
+<area shape="rect" id="Node000001" title="Unit test for the add method. Verifies if flows and systems are correctly added to the model&#39;s contai..." alt="" coords="311,13,516,38"/>
+<area shape="rect" id="Node000002" href="$classunit__Model.html#aa5cda57376f740bb9a9ca67730440157" title="Global execution of all Model unit tests." alt="" coords="108,5,263,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="297,28,263,28,263,23,297,23"/>
+<area shape="rect" id="Node000003" href="$test_2unit_2main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title=" " alt="" coords="5,13,60,38"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="94,28,60,28,60,23,94,23"/>
+</map>

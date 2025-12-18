@@ -1,0 +1,5 @@
+<map id="Model" name="Model">
+<area shape="rect" id="Node000001" title="Class representing the simulation Model." alt="" coords="5,199,135,404"/>
+<area shape="rect" id="Node000002" href="$classIModel.html" title="Interface for Model classes." alt="" coords="5,5,135,151"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="73,164,73,199,67,199,67,164"/>
+</map>

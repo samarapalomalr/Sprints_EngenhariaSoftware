@@ -1,0 +1,15 @@
+<map id="unit_System::run_unit_tests_System" name="unit_System::run_unit_tests_System">
+<area shape="rect" id="Node000001" title="Global execution of all System unit tests." alt="" coords="5,105,154,148"/>
+<area shape="rect" id="Node000002" href="$classunit___system.html#accb697584b89fb5a8a61785463ac4a8c" title="Unit test for the System constructor." alt="" coords="202,5,377,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="116,103,200,58,216,53,212,56,203,62,119,107"/>
+<area shape="rect" id="Node000003" href="$classunit___system.html#a596915c41616d20f252d6102dee67b6b" title="Unit test for the System destructor." alt="" coords="202,72,377,115"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="153,112,189,108,184,111,155,117"/>
+<area shape="rect" id="Node000004" href="$classunit___system.html#a9da0ce9efc6731bc83d60f2f831cd303" title="Unit test for the getValue method. Verifies if the system returns the correct stored value." alt="" coords="202,139,377,181"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="154,136,189,143,184,144,154,141"/>
+<area shape="rect" id="Node000006" href="$classunit___system.html#a87340756c64075eb2006233567b0aa40" title="Unit test for the setValue method. Verifies if the system correctly updates its stored value." alt="" coords="202,205,377,248"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="118,146,203,191,217,199,212,199,200,196,117,151"/>
+<area shape="rect" id="Node000005" href="$class_system.html#aa7d17369d1034e7d8643a63f69d1901d" title="Gets the current value stored in the system." alt="" coords="425,147,549,173"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="377,157,412,160,407,160,378,163"/>
+<area shape="rect" id="Node000007" href="$class_system.html#a1882ddf97ae81fc751283365d9d89ade" title="Sets a new value for the system." alt="" coords="425,213,549,240"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="377,224,412,227,407,227,377,229"/>
+</map>

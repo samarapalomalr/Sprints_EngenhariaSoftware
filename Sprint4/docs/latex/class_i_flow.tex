@@ -1,0 +1,192 @@
+\doxysection{IFlow Class Reference}
+\hypertarget{class_i_flow}{}\label{class_i_flow}\index{IFlow@{IFlow}}
+
+
+Interface for \doxylink{class_flow}{Flow} classes.  
+
+
+
+
+{\ttfamily \#include $<$IFlow.\+h$>$}
+
+
+
+Inheritance diagram for IFlow\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=145pt]{class_i_flow__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for IFlow\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=145pt]{class_i_flow__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+virtual \mbox{\hyperlink{class_i_flow_a197fa36d3e123308aa27f5e1ad71475b}{\texorpdfstring{$\sim$}{\string~}\+IFlow}} ()
+\begin{DoxyCompactList}\small\item\em Virtual destructor. Ensures correct destruction of derived classes. \end{DoxyCompactList}\item 
+virtual void \mbox{\hyperlink{class_i_flow_aaf58447062f8bab7553caf3ce476d36f}{set\+Origin}} (\mbox{\hyperlink{class_i_system}{ISystem}} \texorpdfstring{$\ast$}{*}s)=0
+\begin{DoxyCompactList}\small\item\em Pure virtual method to set the source system. \end{DoxyCompactList}\item 
+virtual void \mbox{\hyperlink{class_i_flow_a5a010a589ac1e6dc24475080df962550}{set\+Target}} (\mbox{\hyperlink{class_i_system}{ISystem}} \texorpdfstring{$\ast$}{*}s)=0
+\begin{DoxyCompactList}\small\item\em Pure virtual method to set the target system. \end{DoxyCompactList}\item 
+virtual \mbox{\hyperlink{class_i_system}{ISystem}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_i_flow_a2b961b51d5e600290d7c695a3798fe1c}{get\+Origin}} () const =0
+\begin{DoxyCompactList}\small\item\em Pure virtual method to get the source system. \end{DoxyCompactList}\item 
+virtual \mbox{\hyperlink{class_i_system}{ISystem}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_i_flow_a84c4fe2b587d5cfcd8cf0ec19c065a63}{get\+Target}} () const =0
+\begin{DoxyCompactList}\small\item\em Pure virtual method to get the target system. \end{DoxyCompactList}\item 
+virtual double \mbox{\hyperlink{class_i_flow_a12e0025f896f46242c0125fcf6941458}{equation}} ()=0
+\begin{DoxyCompactList}\small\item\em Pure virtual method to calculate the flow equation. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Interface for \doxylink{class_flow}{Flow} classes. 
+
+Defines the essential methods that any \doxylink{class_flow}{Flow} implementation must provide, ensuring connection between systems and equation calculation. 
+
+\label{doc-constructors}
+\Hypertarget{class_i_flow_doc-constructors}
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{class_i_flow_a197fa36d3e123308aa27f5e1ad71475b}\index{IFlow@{IFlow}!````~IFlow@{\texorpdfstring{$\sim$}{\string~}IFlow}}
+\index{````~IFlow@{\texorpdfstring{$\sim$}{\string~}IFlow}!IFlow@{IFlow}}
+\doxysubsubsection{\texorpdfstring{\texorpdfstring{$\sim$}{\string~}IFlow()}{\string~IFlow()}}
+{\footnotesize\ttfamily \label{class_i_flow_a197fa36d3e123308aa27f5e1ad71475b} 
+virtual IFlow\+::\texorpdfstring{$\sim$}{\string~}\+IFlow (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [virtual]}}
+
+
+
+Virtual destructor. Ensures correct destruction of derived classes. 
+
+
+
+\label{doc-func-members}
+\Hypertarget{class_i_flow_doc-func-members}
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_i_flow_a12e0025f896f46242c0125fcf6941458}\index{IFlow@{IFlow}!equation@{equation}}
+\index{equation@{equation}!IFlow@{IFlow}}
+\doxysubsubsection{\texorpdfstring{equation()}{equation()}}
+{\footnotesize\ttfamily \label{class_i_flow_a12e0025f896f46242c0125fcf6941458} 
+virtual double IFlow\+::equation (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+Pure virtual method to calculate the flow equation. 
+
+\begin{DoxyReturn}{Returns}
+The calculated flow rate. 
+\end{DoxyReturn}
+
+
+Implemented in \mbox{\hyperlink{class_flow_aa1ad5f820c1f10f9e19c555af8bf69f2}{Flow}}.
+
+\Hypertarget{class_i_flow_a2b961b51d5e600290d7c695a3798fe1c}\index{IFlow@{IFlow}!getOrigin@{getOrigin}}
+\index{getOrigin@{getOrigin}!IFlow@{IFlow}}
+\doxysubsubsection{\texorpdfstring{getOrigin()}{getOrigin()}}
+{\footnotesize\ttfamily \label{class_i_flow_a2b961b51d5e600290d7c695a3798fe1c} 
+virtual \mbox{\hyperlink{class_i_system}{ISystem}} \texorpdfstring{$\ast$}{*} IFlow\+::get\+Origin (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+Pure virtual method to get the source system. 
+
+\begin{DoxyReturn}{Returns}
+Pointer to the source system. 
+\end{DoxyReturn}
+
+
+Implemented in \mbox{\hyperlink{class_flow_aea872d9c16394ca9605c9d5508a45fa9}{Flow}}.
+
+Here is the caller graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=309pt]{class_i_flow_a2b961b51d5e600290d7c695a3798fe1c_icgraph}
+\end{center}
+\end{figure}
+\Hypertarget{class_i_flow_a84c4fe2b587d5cfcd8cf0ec19c065a63}\index{IFlow@{IFlow}!getTarget@{getTarget}}
+\index{getTarget@{getTarget}!IFlow@{IFlow}}
+\doxysubsubsection{\texorpdfstring{getTarget()}{getTarget()}}
+{\footnotesize\ttfamily \label{class_i_flow_a84c4fe2b587d5cfcd8cf0ec19c065a63} 
+virtual \mbox{\hyperlink{class_i_system}{ISystem}} \texorpdfstring{$\ast$}{*} IFlow\+::get\+Target (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+Pure virtual method to get the target system. 
+
+\begin{DoxyReturn}{Returns}
+Pointer to the target system. 
+\end{DoxyReturn}
+
+
+Implemented in \mbox{\hyperlink{class_flow_ad2797c08ca651e1f318ce0215f01e7ca}{Flow}}.
+
+Here is the caller graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=310pt]{class_i_flow_a84c4fe2b587d5cfcd8cf0ec19c065a63_icgraph}
+\end{center}
+\end{figure}
+\Hypertarget{class_i_flow_aaf58447062f8bab7553caf3ce476d36f}\index{IFlow@{IFlow}!setOrigin@{setOrigin}}
+\index{setOrigin@{setOrigin}!IFlow@{IFlow}}
+\doxysubsubsection{\texorpdfstring{setOrigin()}{setOrigin()}}
+{\footnotesize\ttfamily \label{class_i_flow_aaf58447062f8bab7553caf3ce476d36f} 
+virtual void IFlow\+::set\+Origin (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{class_i_system}{ISystem}} \texorpdfstring{$\ast$}{*}}]{s}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+Pure virtual method to set the source system. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em s} & Pointer to the source system. \\
+\hline
+\end{DoxyParams}
+
+
+Implemented in \mbox{\hyperlink{class_flow_ae004a9e10ce4fe44c7355f8b2b067246}{Flow}}.
+
+Here is the caller graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{class_i_flow_aaf58447062f8bab7553caf3ce476d36f_icgraph}
+\end{center}
+\end{figure}
+\Hypertarget{class_i_flow_a5a010a589ac1e6dc24475080df962550}\index{IFlow@{IFlow}!setTarget@{setTarget}}
+\index{setTarget@{setTarget}!IFlow@{IFlow}}
+\doxysubsubsection{\texorpdfstring{setTarget()}{setTarget()}}
+{\footnotesize\ttfamily \label{class_i_flow_a5a010a589ac1e6dc24475080df962550} 
+virtual void IFlow\+::set\+Target (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{class_i_system}{ISystem}} \texorpdfstring{$\ast$}{*}}]{s}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+Pure virtual method to set the target system. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em s} & Pointer to the target system. \\
+\hline
+\end{DoxyParams}
+
+
+Implemented in \mbox{\hyperlink{class_flow_ab657cccd299bed10b604e0a7438c6956}{Flow}}.
+
+Here is the caller graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{class_i_flow_a5a010a589ac1e6dc24475080df962550_icgraph}
+\end{center}
+\end{figure}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+My\+Vensim/src/lib/interface/\mbox{\hyperlink{_i_flow_8h}{IFlow.\+h}}\end{DoxyCompactItemize}

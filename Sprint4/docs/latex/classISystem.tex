@@ -1,0 +1,114 @@
+\doxysection{ISystem Class Reference}
+\hypertarget{classISystem}{}\label{classISystem}\index{ISystem@{ISystem}}
+
+
+Interface for \doxylink{classSystem}{System} classes.  
+
+
+
+
+{\ttfamily \#include $<$ISystem.\+h$>$}
+
+
+
+Inheritance diagram for ISystem\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=159pt]{classISystem__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for ISystem\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=157pt]{classISystem__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+virtual \mbox{\hyperlink{classISystem_a0ba048ff63adcea2cf3139c43491e253}{\texorpdfstring{$\sim$}{\string~}\+ISystem}} ()
+\begin{DoxyCompactList}\small\item\em Virtual destructor. \end{DoxyCompactList}\item 
+virtual double \mbox{\hyperlink{classISystem_a055be19f8365dd9f4f82d322edea9f00}{get\+Value}} () const =0
+\begin{DoxyCompactList}\small\item\em Pure virtual method to get the stored value. \end{DoxyCompactList}\item 
+virtual void \mbox{\hyperlink{classISystem_a8940670c0bfdb0fbd924e9ab75244d03}{set\+Value}} (double v)=0
+\begin{DoxyCompactList}\small\item\em Pure virtual method to set the stored value. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Interface for \doxylink{classSystem}{System} classes. 
+
+Defines the basic operations for a system (stock), allowing value retrieval and modification. 
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classISystem_a0ba048ff63adcea2cf3139c43491e253}\label{classISystem_a0ba048ff63adcea2cf3139c43491e253} 
+\index{ISystem@{ISystem}!````~ISystem@{\texorpdfstring{$\sim$}{\string~}ISystem}}
+\index{````~ISystem@{\texorpdfstring{$\sim$}{\string~}ISystem}!ISystem@{ISystem}}
+\doxysubsubsection{\texorpdfstring{\texorpdfstring{$\sim$}{\string~}ISystem()}{\string~ISystem()}}
+{\footnotesize\ttfamily virtual ISystem\+::\texorpdfstring{$\sim$}{\string~}\+ISystem (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [virtual]}}
+
+
+
+Virtual destructor. 
+
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classISystem_a055be19f8365dd9f4f82d322edea9f00}\label{classISystem_a055be19f8365dd9f4f82d322edea9f00} 
+\index{ISystem@{ISystem}!getValue@{getValue}}
+\index{getValue@{getValue}!ISystem@{ISystem}}
+\doxysubsubsection{\texorpdfstring{getValue()}{getValue()}}
+{\footnotesize\ttfamily virtual double ISystem\+::get\+Value (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+Pure virtual method to get the stored value. 
+
+\begin{DoxyReturn}{Returns}
+The current value. 
+\end{DoxyReturn}
+
+
+Implemented in \mbox{\hyperlink{classSystem_aa7d17369d1034e7d8643a63f69d1901d}{System}}.
+
+Here is the caller graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classISystem_a055be19f8365dd9f4f82d322edea9f00_icgraph}
+\end{center}
+\end{figure}
+\Hypertarget{classISystem_a8940670c0bfdb0fbd924e9ab75244d03}\label{classISystem_a8940670c0bfdb0fbd924e9ab75244d03} 
+\index{ISystem@{ISystem}!setValue@{setValue}}
+\index{setValue@{setValue}!ISystem@{ISystem}}
+\doxysubsubsection{\texorpdfstring{setValue()}{setValue()}}
+{\footnotesize\ttfamily virtual void ISystem\+::set\+Value (\begin{DoxyParamCaption}\item[{double}]{v }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+Pure virtual method to set the stored value. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em v} & The new value. \\
+\hline
+\end{DoxyParams}
+
+
+Implemented in \mbox{\hyperlink{classSystem_a1882ddf97ae81fc751283365d9d89ade}{System}}.
+
+Here is the caller graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classISystem_a8940670c0bfdb0fbd924e9ab75244d03_icgraph}
+\end{center}
+\end{figure}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+My\+Vensim/src/lib/interface/\mbox{\hyperlink{ISystem_8h}{ISystem.\+h}}\end{DoxyCompactItemize}

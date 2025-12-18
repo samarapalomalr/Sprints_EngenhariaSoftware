@@ -1,0 +1,5 @@
+<map id="unit_Model::unit_Model_add" name="unit_Model::unit_Model_add">
+<area shape="rect" id="Node000001" title="Unit test for the add method. Verifies if flows and systems are correctly added to the model&#39;s contai..." alt="" coords="5,5,211,31"/>
+<area shape="rect" id="Node000002" href="$classModel.html#a6dce2394e95fc5209e35b8a42bad099e" title="Adds a System to the model." alt="" coords="259,5,353,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="211,15,245,15,245,21,211,21"/>
+</map>

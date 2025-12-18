@@ -1,0 +1,7 @@
+<map id="Flow" name="Flow">
+<area shape="rect" id="Node000001" title="Abstract class representing a Flow in the system." alt="" coords="65,248,171,473"/>
+<area shape="rect" id="Node000002" href="$classIFlow.html" title="Interface for Flow classes." alt="" coords="5,5,105,171"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="80,183,95,247,89,248,75,185"/>
+<area shape="rect" id="Node000003" href="$classISystem.html" title="Interface for System classes." alt="" coords="129,35,232,141"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="171,141,150,233,145,231,166,140"/>
+</map>

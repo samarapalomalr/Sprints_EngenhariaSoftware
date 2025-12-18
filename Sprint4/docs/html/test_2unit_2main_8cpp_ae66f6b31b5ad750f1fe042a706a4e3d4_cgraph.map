@@ -1,0 +1,45 @@
+<map id="main" name="main">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,543,60,569"/>
+<area shape="rect" id="Node000002" href="$classunit__Flow.html#ad9a52828097689f9011d9b4840d9e715" title="Global execution of all Flow unit tests. Calls all individual test methods in this class." alt="" coords="117,229,263,269"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="38,542,170,280,175,283,43,544"/>
+<area shape="rect" id="Node000010" href="$classunit__Model.html#aa5cda57376f740bb9a9ca67730440157" title="Global execution of all Model unit tests." alt="" coords="113,536,267,576"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="60,553,99,553,99,559,60,559"/>
+<area shape="rect" id="Node000016" href="$classunit__System.html#a521c0a0a4b3dca5cf11a4335d763dbb4" title="Global execution of all System unit tests." alt="" coords="108,760,272,800"/>
+<area shape="poly" id="edge15_Node000001_Node000016" title=" " alt="" coords="45,567,169,747,165,750,41,570"/>
+<area shape="rect" id="Node000003" href="$classunit__Flow.html#aeca82ddda0b4ee194db85d42236ee72b" title="Unit test for the Flow constructor. Verifies if the object is created correctly and initial attribute..." alt="" coords="345,5,500,45"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="197,228,214,191,240,145,275,97,318,55,331,47,334,51,322,59,279,100,245,148,219,194,202,230"/>
+<area shape="rect" id="Node000004" href="$classunit__Flow.html#a4264f6aaa5bcba12f3418caed0c0102e" title="Unit test for the Flow destructor. Checks for memory leaks or correct cleanup (if applicable)." alt="" coords="345,69,500,109"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="205,227,252,174,283,144,319,119,331,112,334,117,321,124,287,149,255,177,209,231"/>
+<area shape="rect" id="Node000005" href="$classunit__Flow.html#a26b369695f7d608ae1f98dba29f488b7" title="Unit test for the equation method. Verifies if the flow calculation logic is correct." alt="" coords="345,133,500,173"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="227,227,319,183,339,175,341,180,321,188,229,232"/>
+<area shape="rect" id="Node000006" href="$classunit__Flow.html#ac5d4345d11e6bca48e49893c02c35aeb" title="Unit test for the getOrigin method. Verifies if the returned source system matches the assigned one." alt="" coords="345,197,500,237"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="262,237,331,227,332,232,263,242"/>
+<area shape="rect" id="Node000007" href="$classunit__Flow.html#a16438d3c850ad6fb04ccb60477aa062f" title="Unit test for the getTarget method. Verifies if the returned target system matches the assigned one." alt="" coords="345,261,500,301"/>
+<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="263,257,332,266,331,272,262,262"/>
+<area shape="rect" id="Node000008" href="$classunit__Flow.html#aa2f4d8aaf2ed7fc9d2758451ccee1ebc" title="Unit test for the setOrigin method. Verifies if the source system is correctly assigned to the Flow." alt="" coords="345,325,500,365"/>
+<area shape="poly" id="edge7_Node000002_Node000008" title=" " alt="" coords="229,267,321,311,341,318,339,323,319,316,227,272"/>
+<area shape="rect" id="Node000009" href="$classunit__Flow.html#a30be3b81041c0f1143437777a05c4668" title="Unit test for the setTarget method. Verifies if the target system is correctly assigned to the Flow." alt="" coords="345,389,500,429"/>
+<area shape="poly" id="edge8_Node000002_Node000009" title=" " alt="" coords="209,268,255,321,287,350,321,375,334,382,331,386,319,380,283,354,252,325,205,271"/>
+<area shape="rect" id="Node000011" href="$classunit__Model.html#a6937cbc3bbf4463c2293d94277b17ee8" title="Unit test for the add method. Verifies if flows and systems are correctly added to the model&#39;s contai..." alt="" coords="320,454,525,479"/>
+<area shape="poly" id="edge10_Node000010_Node000011" title=" " alt="" coords="225,534,269,511,319,490,347,480,349,485,321,494,272,516,228,538"/>
+<area shape="rect" id="Node000013" href="$classunit__Model.html#a175482d30b773ab66bb70f2107cbb59f" title="Unit test for the Model constructor." alt="" coords="335,504,510,544"/>
+<area shape="poly" id="edge12_Node000010_Node000013" title=" " alt="" coords="268,543,321,535,322,541,268,548"/>
+<area shape="rect" id="Node000014" href="$classunit__Model.html#a4f3e8538de4a075eefeca91ae93568dc" title="Unit test for the Model destructor." alt="" coords="335,568,510,608"/>
+<area shape="poly" id="edge13_Node000010_Node000014" title=" " alt="" coords="268,564,322,571,321,577,268,569"/>
+<area shape="rect" id="Node000015" href="$classunit__Model.html#ae8aad975757086f84ead4508ec11dace" title="Unit test for the runSimulation method. Verifies if the simulation advances time and updates values c..." alt="" coords="335,632,510,672"/>
+<area shape="poly" id="edge14_Node000010_Node000015" title=" " alt="" coords="229,574,321,618,341,625,339,630,319,622,227,578"/>
+<area shape="rect" id="Node000012" href="$classModel.html#a6dce2394e95fc5209e35b8a42bad099e" title="Adds a System to the model." alt="" coords="594,454,689,479"/>
+<area shape="poly" id="edge11_Node000011_Node000012" title=" " alt="" coords="526,464,580,464,580,469,526,469"/>
+<area shape="rect" id="Node000017" href="$classunit__System.html#accb697584b89fb5a8a61785463ac4a8c" title="Unit test for the System constructor." alt="" coords="327,696,519,736"/>
+<area shape="poly" id="edge16_Node000016_Node000017" title=" " alt="" coords="263,757,336,737,337,742,264,762"/>
+<area shape="rect" id="Node000018" href="$classunit__System.html#a596915c41616d20f252d6102dee67b6b" title="Unit test for the System destructor." alt="" coords="327,760,519,800"/>
+<area shape="poly" id="edge17_Node000016_Node000018" title=" " alt="" coords="272,777,313,777,313,783,272,783"/>
+<area shape="rect" id="Node000019" href="$classunit__System.html#a9da0ce9efc6731bc83d60f2f831cd303" title="Unit test for the getValue method. Verifies if the system returns the correct stored value." alt="" coords="327,824,519,864"/>
+<area shape="poly" id="edge18_Node000016_Node000019" title=" " alt="" coords="264,798,337,818,336,823,263,803"/>
+<area shape="rect" id="Node000021" href="$classunit__System.html#a87340756c64075eb2006233567b0aa40" title="Unit test for the setValue method. Verifies if the system correctly updates its stored value." alt="" coords="327,888,519,928"/>
+<area shape="poly" id="edge20_Node000016_Node000021" title=" " alt="" coords="215,798,262,836,321,874,336,880,334,885,319,878,259,840,212,802"/>
+<area shape="rect" id="Node000020" href="$classSystem.html#aa7d17369d1034e7d8643a63f69d1901d" title="Gets the current value stored in the system." alt="" coords="573,831,709,857"/>
+<area shape="poly" id="edge19_Node000019_Node000020" title=" " alt="" coords="519,841,560,841,560,847,519,847"/>
+<area shape="rect" id="Node000022" href="$classSystem.html#a1882ddf97ae81fc751283365d9d89ade" title="Sets a new value for the system." alt="" coords="574,895,709,921"/>
+<area shape="poly" id="edge21_Node000021_Node000022" title=" " alt="" coords="519,905,561,905,561,911,519,911"/>
+</map>

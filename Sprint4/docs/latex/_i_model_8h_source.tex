@@ -1,0 +1,26 @@
+\doxysection{IModel.\+h}
+\hypertarget{_i_model_8h_source}{}\label{_i_model_8h_source}\index{MyVensim/src/lib/interface/IModel.h@{MyVensim/src/lib/interface/IModel.h}}
+\mbox{\hyperlink{_i_model_8h}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ IMODEL\_H}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ IMODEL\_H}}
+\DoxyCodeLine{00003\ }
+\DoxyCodeLine{00004\ \textcolor{keyword}{class\ }\mbox{\hyperlink{class_i_system}{ISystem}};}
+\DoxyCodeLine{00005\ \textcolor{keyword}{class\ }\mbox{\hyperlink{class_i_flow}{IFlow}};}
+\DoxyCodeLine{00006\ }
+\DoxyCodeLine{00013\ \textcolor{keyword}{class\ }\mbox{\hyperlink{class_i_model}{IModel}}\ \{}
+\DoxyCodeLine{00014\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00018\ \ \ \ \ \textcolor{keyword}{virtual}\ \mbox{\hyperlink{class_i_model_aa2186cfae3cae48a544121fed2658ff5}{\string~IModel}}()\{\};}
+\DoxyCodeLine{00019\ }
+\DoxyCodeLine{00024\ \ \ \ \ \textcolor{keyword}{virtual}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_i_model_ae3e4b17cdf888d49af7624b3bb68bfea}{add}}(\mbox{\hyperlink{class_i_system}{ISystem}}\ *s)\ =\ 0;}
+\DoxyCodeLine{00025\ }
+\DoxyCodeLine{00030\ \ \ \ \ \textcolor{keyword}{virtual}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_i_model_af719ab8b177ef974818492221648010f}{add}}(\mbox{\hyperlink{class_i_flow}{IFlow}}\ *f)\ =\ 0;}
+\DoxyCodeLine{00031\ }
+\DoxyCodeLine{00035\ \ \ \ \ \textcolor{keyword}{virtual}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_i_model_adcd130c69b5bece100edcafb41c9f49b}{runSimulation}}()\ =\ 0;}
+\DoxyCodeLine{00036\ }
+\DoxyCodeLine{00042\ \ \ \ \ \textcolor{keyword}{virtual}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_i_model_af7bc3c76ebd9d5fd892bdadb1d121cdc}{runSimulation}}(\textcolor{keywordtype}{int}\ startTime,\ \textcolor{keywordtype}{int}\ endTime)\ =\ 0;}
+\DoxyCodeLine{00043\ \};}
+\DoxyCodeLine{00044\ }
+\DoxyCodeLine{00045\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{//\ IMODEL\_H}}
+
+\end{DoxyCode}

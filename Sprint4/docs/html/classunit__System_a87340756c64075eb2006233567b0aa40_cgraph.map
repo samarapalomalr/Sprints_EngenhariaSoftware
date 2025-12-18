@@ -1,0 +1,5 @@
+<map id="unit_System::unit_System_setValue" name="unit_System::unit_System_setValue">
+<area shape="rect" id="Node000001" title="Unit test for the setValue method. Verifies if the system correctly updates its stored value." alt="" coords="5,5,197,45"/>
+<area shape="rect" id="Node000002" href="$classSystem.html#a1882ddf97ae81fc751283365d9d89ade" title="Sets a new value for the system." alt="" coords="245,13,380,38"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="198,23,231,23,231,28,198,28"/>
+</map>

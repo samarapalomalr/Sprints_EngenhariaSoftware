@@ -1,0 +1,5 @@
+<map id="unit_Flow::unit_Flow_setTarget" name="unit_Flow::unit_Flow_setTarget">
+<area shape="rect" id="Node000001" title="Unit test for the setTarget method. Verifies if the target system is correctly assigned to the Flow." alt="" coords="5,5,147,48"/>
+<area shape="rect" id="Node000002" href="$class_flow.html#ab657cccd299bed10b604e0a7438c6956" title="Sets the target system of the flow." alt="" coords="195,13,306,40"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="147,24,182,26,177,27,147,29"/>
+</map>

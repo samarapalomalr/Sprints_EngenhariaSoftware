@@ -1,0 +1,5 @@
+<map id="IFlow" name="IFlow">
+<area shape="rect" id="Node000001" title="Interface for Flow classes." alt="" coords="6,5,92,181"/>
+<area shape="rect" id="Node000002" href="$class_flow.html" title="Abstract class representing a Flow in the system." alt="" coords="5,229,92,491"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="49,194,51,230,46,229,49,199"/>
+</map>
